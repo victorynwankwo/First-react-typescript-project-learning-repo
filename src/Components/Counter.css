@@ -1,0 +1,16 @@
+.counter-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    gap: 1rem;
+}
+p{
+    font-size: 2rem;
+}
+button{
+    padding: 10px 30px;
+    font-size: 2rem;
+    cursor: pointer;
+}
